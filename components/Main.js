@@ -24,7 +24,7 @@ const Main = () => {
             <Link href='http://www.github.com/Cristhyan1993' target="_blank" className="rounded-sm p-3 cursor-pointer hover:scale-110 ease-in duration-300 flex flex-1 bg-secondaryDark text-secondaryLight justify-center">
               <FaGithub size={30} />
             </Link>
-            <Link href='https://drive.google.com/file/d/1ZP1ebpFy-KYjIXeb-QaPN2tT4g1G50wN/view?usp=sharing' target="_blank" className="rounded-sm p-3 cursor-pointer hover:scale-110 ease-in duration-300 flex flex-1 bg-primaryDark text-secondaryLight justify-center">
+            <Link href='https://drive.google.com/file/d/1GhbXDrB1L0VIv8mylm6b9GZbSfhdGW0q/view?usp=drive_link' target="_blank" className="rounded-sm p-3 cursor-pointer hover:scale-110 ease-in duration-300 flex flex-1 bg-primaryDark text-secondaryLight justify-center">
               <BsFillPersonLinesFill size={30} />
             </Link>
           </div>

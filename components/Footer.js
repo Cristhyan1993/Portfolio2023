@@ -36,7 +36,9 @@ const Footer = () => {
             <h4 className='text-secondary'>Email</h4>
             <p>cristhyancalderon@hotmail.co.uk</p>
           </div>
-          <h4 className='text-secondary'>CV</h4>
+          <Link href="https://drive.google.com/file/d/1GhbXDrB1L0VIv8mylm6b9GZbSfhdGW0q/view?usp=drive_link" target="_blank">
+            <h4 className='text-secondary'>CV</h4>
+          </Link>
           <div className='md:text-left'>
             <h4 className='text-secondary'>Social</h4>
             {
@@ -49,7 +51,7 @@ const Footer = () => {
           </div>
         </div>
         <div className='flex justify-around '>
-          <h4>Portfolio 2024</h4>
+          <h4>Portfolio 2026</h4>
           <div className='flex gap-6 text-2xl'>
           {
               links.map(link => (

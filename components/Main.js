@@ -15,7 +15,7 @@ const Main = () => {
           </h1>
           <h2 className="text-primary">Full Stack Web Developer</h2>
           <p className="text-secondaryLight">
-            Having completed a <span className="text-primary font-bold">FULL STACK</span> bootcamp I learned the fundamentals of <span className="text-primary font-bold">web development, version control, and collaborating as a team.</span> I relish the coding challenge & love learning something new every day.
+            I build scalable web applications and resilient cloud infrastructure from the ground up. With a background in Civil Engineering and 3x AWS Certifications, I bring a structured, systems-level approach to writing <span className="text-primary font-bold">clean code</span> and deploying reliable architectures using <span className="text-primary font-bold">Infrastructure as Code</span>.
           </p>
           <div className="flex flex-col justify-between gap-4 md:flex-row">
             <Link href='http://www.linkedin.com/in/criscalderon' target="_blank" className="rounded-sm p-3 cursor-pointer hover:scale-110 ease-in duration-300 flex flex-1 bg-red-800 text-secondaryLight justify-center">
@@ -30,7 +30,7 @@ const Main = () => {
           </div>
         </div>
         <div className=" justify-center flex flex-none">
-          <Image src="/profileMain.png" width={250} height={250} alt="logo" className="h-[200px] md:h-[300px] w-auto" />
+          <Image src="/profileMain.png" width={250} height={250} alt="logo" className="h-[200px] md:h-[400px] w-auto" />
         </div>
       </div>
     </div>

@@ -27,7 +27,7 @@ const Navbar = () => {
       <div className="max-w-[1080px] mx-auto my-2 flex justify-between items-center w-full h-full px-3">
         <Link href='/' scroll={false}>
           <Image
-            src="/profileMainNoBorder.png"
+            src="/profileMain.png"
             alt="logo"
             width="100"
             height="100"
@@ -47,7 +47,7 @@ const Navbar = () => {
                 Projects
               </li>
             </Link>
-            <Link href="https://drive.google.com/file/d/1ZP1ebpFy-KYjIXeb-QaPN2tT4g1G50wN/view?usp=sharing" target="_blank">
+            <Link href="https://drive.google.com/file/d/1GhbXDrB1L0VIv8mylm6b9GZbSfhdGW0q/view?usp=drive_link" target="_blank">
               <li className="navbarLi">
                 CV
               </li>
@@ -78,7 +78,7 @@ const Navbar = () => {
           <div>
             <div className="flex w-sull items-center justify-between">
               <Link href='/' scroll={false}><Image
-                src="/profileMainNoBorder.png"
+                src="/profileMain.png"
                 width="75"
                 height="75"
                 alt="logo"
@@ -106,7 +106,7 @@ const Navbar = () => {
               <Link href="/#projects" scroll={false}>
                 <li onClick={() => setNav(false)} className="py-4 text-sm">Projects</li>
               </Link>
-              <Link href="https://drive.google.com/file/d/11tCW1SS13UouMU4tdp51fwkmcSWGzDsK/view" target="_blank">
+              <Link href="https://drive.google.com/file/d/1GhbXDrB1L0VIv8mylm6b9GZbSfhdGW0q/view?usp=drive_link" target="_blank">
                 <li onClick={() => setNav(false)} className="py-4 text-sm">CV</li>
               </Link>
               <Link href="/#contact" scroll={false}>

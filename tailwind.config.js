@@ -15,7 +15,12 @@ module.exports = {
         secondary: "var(--secondary)",
         secondaryLight: "var(--secondaryLight)",
         secondaryDark: "var(--secondaryDark)"
-      }
+      },
+      keyframes: {
+        'infinite-scroll': {
+          '0%': { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' },
+      },
     //   animation:{
     //   slideL: "slideL 500ms linear",
     //   slideR: "slideR 500ms linear"
@@ -30,6 +35,10 @@ module.exports = {
     //     '100%' : {transform: 'translateX(0)'}
     // }}
   },
+      animation: {
+        'infinite-scroll': 'infinite-scroll 20s linear infinite',
+      },
+    },
   },
   plugins: [],
 }

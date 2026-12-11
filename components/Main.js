@@ -8,7 +8,7 @@ import TypeAnimationComp from "./service/TypeAnimation";
 const Main = () => {
   return (
     <div id="home" className="w-full translate-y-20 h-[100vh]">
-      <div className="max-w-[1080px] w-full mx-auto h-[100%] p-4 flex justify-center flex-wrap items-center gap-24">
+      <div className="max-w-[1080px] w-full mx-auto h-[100%] p-4 flex justify-center flex-wrap-reverse items-center gap-24">
         <div className=" flex flex-col flex-1 gap-6 text-center md:text-start">
           <h1 className="text-primaryLight">
             <TypeAnimationComp />

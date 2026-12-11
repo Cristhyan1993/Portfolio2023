@@ -17,7 +17,7 @@ const Projects = () => {
       description: "A full stack app where users can share, rate and review movies.",
       technologies: "JavaScript, CSS, Angular, TMDB API, Material UI",
       image: "/seenIt.png",
-      url: "https://main.d1lodbms672x7t.amplifyapp.com/",
+      url: "https://seenit-7z4o.onrender.com/",
       githubUrl: "https://github.com/TheKingSnoop/imdb-project-ui",
     },
     {
